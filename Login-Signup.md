@@ -1,0 +1,2 @@
+- Email/PW
+- Google Login
